@@ -1,5 +1,5 @@
 # Computer Science 
-## Programming
+### Programming
 * Udemy - Beginning C++ Programming - From Beginner to Beyond
 * Udacity - Nanodegree - Learn C++ by Coding Five Projects
 * Structure and Interpretation of Computer Programs (Book and MIT course)
