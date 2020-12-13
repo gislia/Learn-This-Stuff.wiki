@@ -39,6 +39,8 @@
 * Coursera - Imperial College Lonson - Mathematics for Machine Learning Specialization
 
 ### Causaltity
+* The Book of Why
+* Interpretable Machine Learning
 
 ### Artificial intelligence
 * Artificial Intelligence: A Modern Approach (Book)
