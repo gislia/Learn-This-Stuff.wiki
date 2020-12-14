@@ -63,6 +63,11 @@
 ### Big Data
 * Udacity - Nanodegree - Data Engineering
 
+### Bayesian Statistics
+Rethinking Statistics (Book and youtube)
+
+### Monte Carlo Simulation
+
 ### Econometrics
 * Youtube - Ben Lambert 
 
