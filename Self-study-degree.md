@@ -64,7 +64,7 @@
 * Udacity - Nanodegree - Data Engineering
 
 ### Bayesian Statistics
-Rethinking Statistics (Book and youtube)
+* Rethinking Statistics (Book and youtube)
 
 ### Monte Carlo Simulation
 
