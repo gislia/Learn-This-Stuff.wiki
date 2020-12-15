@@ -38,7 +38,7 @@
 * edX - MIT - MicroMasters® Program in - Statistics and Data Science
 * Coursera - Imperial College Lonson - Mathematics for Machine Learning Specialization
 
-### Causaltity
+### Causality
 * The Book of Why
 * Interpretable Machine Learning
 
