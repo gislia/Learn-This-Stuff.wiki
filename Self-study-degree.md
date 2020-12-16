@@ -38,7 +38,7 @@
 # Data Science
 ### Probability, Statistics and Mathematics
 * edX - MIT - MicroMasters® Program in - Statistics and Data Science
-* Coursera - Imperial College Lonson - Mathematics for Machine Learning Specialization
+* Coursera - Imperial College London - Mathematics for Machine Learning Specialization
 
 ### Causality
 * The Book of Why
