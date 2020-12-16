@@ -11,6 +11,8 @@
 
 ### C++ Algorithms and data structures
 * Coursera - UCSD and HSE - Data Structures and Algorithms Specialization
+* Mastering Data Structures & Algorithms using C and C++
+* Algoexpert
 
 ### Computer Architecture
 * Coursera - Princeton - Computer Architecture
