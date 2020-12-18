@@ -7,7 +7,7 @@
 * Languages: C++, R, Julia, JavaSript, SAS, Python
 
 ### Discrete Mathemathics
-* Concrete Mathematics: A Foundation for Computer Science (Books)
+* Coursera - HSE - Concrete Mathematics: A Foundation for Computer Science (Books)
 
 ### C++ Algorithms and data structures
 * Coursera - UCSD and HSE - Data Structures and Algorithms Specialization
