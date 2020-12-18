@@ -1,14 +1,13 @@
 # Data Science
 ### Programming
 * edX - Dartmouth - Professional Certificate in C Programming with Linux
-* Udemy - Beginning C++ Programming - From Beginner to Beyond
 * Udacity - Nanodegree - Learn C++ by Coding Five Projects
 * Structure and Interpretation of Computer Programs (Book and MIT course)
 * Introduction to Computational Thinking - computationalthinking.mit.edu
 * Languages: C++, R, Julia, JavaSript, SAS, Python
 
 ### Discrete Mathemathics
-* Coursera - UCSD and HSE - Concrete Mathematics: A Foundation for Computer Science (Books)
+* Coursera - UCSD and HSE - Introduction to Discrete Mathematics for Computer Science Specialization
 
 ### C++ Algorithms and data structures
 * Coursera - UCSD and HSE - Data Structures and Algorithms Specialization
