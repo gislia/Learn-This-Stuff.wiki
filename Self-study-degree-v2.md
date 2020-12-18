@@ -1,4 +1,4 @@
-# Computer Science 
+# Data Science
 ### Programming
 * edX - Dartmouth - Professional Certificate in C Programming with Linux
 * Udemy - Beginning C++ Programming - From Beginner to Beyond
@@ -12,31 +12,7 @@
 
 ### C++ Algorithms and data structures
 * Coursera - UCSD and HSE - Data Structures and Algorithms Specialization
-* Mastering Data Structures & Algorithms using C and C++
-* Algoexpert
 
-### Computer Architecture
-* Coursera - Princeton - Computer Architecture
-
-### Complexity and Computability
-* Udacity - Georgia Tech - Computability, Complexity & Algorithms
-
-### Operating Systems
-* Operating System Concepts (Book)
-
-### Networking
-* CS144 Introduction to Computer Networking Fall 2016 Stanford University (Youtube)
-
-### Compilers
-* Compilers: Principles, Techniques, and Tools (Books)
-
-### Databases
-* Youtube - Berkeley - CS w186 Introduction to Database Systems  
-
-### Distributed Systems
-* Designing Data-Intensive Applications (Book)
-
-# Data Science
 ### Probability, Statistics and Mathematics
 * edX - MIT - MicroMasters® Program in - Statistics and Data Science
 * Coursera - Imperial College London - Mathematics for Machine Learning Specialization
