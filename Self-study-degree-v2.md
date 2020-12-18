@@ -51,8 +51,8 @@
 * Youtube - Ben Lambert 
 
 ### Economics
-* Agent Based Simulation
-* SFC
+* Agent Based Modelling
+* Stock Flow Consistent Modelling (SFC)
 * Agent Based SFC
 
 ### Credit Risk
