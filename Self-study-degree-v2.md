@@ -40,6 +40,8 @@
 ### Big Data
 * Udacity - Nanodegree - Data Engineering
 
+### HPC
+
 ### Bayesian Statistics
 * Rethinking Statistics (Book and youtube)
 
