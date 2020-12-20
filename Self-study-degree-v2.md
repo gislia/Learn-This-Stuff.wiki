@@ -41,6 +41,7 @@
 * Udacity - Nanodegree - Data Engineering
 
 ### HPC
+* Udacity -  Georgia Tech - High Performance Computing
 
 ### Bayesian Statistics
 * Rethinking Statistics (Book and youtube)
