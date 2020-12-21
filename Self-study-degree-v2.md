@@ -1,6 +1,7 @@
 # Data Science
 ### Programming
 * edX - Dartmouth - Professional Certificate in C Programming with Linux
+* Udacity - C++ Nanodegree Certification for Programmers
 * Structure and Interpretation of Computer Programs (Book and MIT course)
 * Introduction to Computational Thinking - computationalthinking.mit.edu
 * Languages: C, C++, R, Julia, JavaSript, SAS, Python, SQL
