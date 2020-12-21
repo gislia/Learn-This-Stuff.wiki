@@ -8,7 +8,7 @@
 ### Discrete Mathemathics
 * Coursera - UCSD and HSE - Introduction to Discrete Mathematics for Computer Science Specialization
 
-### C++ Algorithms and data structures
+### Algorithms and data structures
 * Coursera - UCSD and HSE - Data Structures and Algorithms Specialization
 
 ### Probability, Statistics and Mathematics
