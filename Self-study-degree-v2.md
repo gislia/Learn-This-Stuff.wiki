@@ -12,6 +12,7 @@
 
 ### Algorithms and data structures
 * Coursera - UCSD and HSE - Data Structures and Algorithms Specialization
+* The Algorithm Design Manual (Book by Steven Skiena)
 
 ### Probability, Statistics and Mathematics
 * edX - MIT - MicroMasters® Program in - Statistics and Data Science
