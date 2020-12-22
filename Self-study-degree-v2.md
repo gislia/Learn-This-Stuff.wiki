@@ -32,6 +32,7 @@
 * Coursera - Higher School of Economics - Advanced Machine Learning Specialization
 * edX - NYU - Professional Certificate in - Machine Learning and Finance
 * Feature Engineering and Selection: A Practical Approach for Predictive Models
+* Superintelligence: Paths, Dangers, Strategies (Book by Nick Bostrom)
 * Tidymodels
 
 ### Deep Learning
