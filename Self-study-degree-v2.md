@@ -52,6 +52,9 @@
 
 ### Econometrics
 * Youtube - Ben Lambert 
+* SOAS - Econometric Principles and Data Analysis
+* SOAS - Econometric Analysis and Applications
+* SOAS - Financial Econometrics
 
 ### Economics
 * Algorithmic Game Theory
