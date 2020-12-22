@@ -57,9 +57,13 @@
 * SOAS - Econometric Analysis and Applications
 * SOAS - Financial Econometrics
 
-### Economics
-* Algorithmic Game Theory
-* Agent Based Modelling
-* Stock Flow Consistent Modelling (SFC)
-* Agent Based SFC
+### Algorithmic Economics
+* A course in game theory (Book by Martin J. Osborne and Ariel Rubinstein) 
+* An introduction to the theory of mechanism design (Book by Tilman Borger)
+* Algorithmic Game Theory (Book by Noam Nisan, Tim Roughgarden, Eva Tard¨os, and Vijay Vazirani)
+
+### Agent Based Modelling
+
+### Stock Flow Consistent Modelling (SFC)
+
 
