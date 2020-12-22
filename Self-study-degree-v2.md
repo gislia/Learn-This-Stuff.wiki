@@ -49,6 +49,7 @@
 * Rethinking Statistics (Book and youtube)
 
 ### Monte Carlo Simulation
+* Monte-Carlo Simulation-Based Statistical Modeling
 
 ### Econometrics
 * Youtube - Ben Lambert 
