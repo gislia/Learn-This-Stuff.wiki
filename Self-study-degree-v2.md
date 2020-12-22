@@ -67,8 +67,6 @@
 
 ### Agent Based Modelling
 
-### Genetic Algorithms
-
 ### Stock Flow Consistent Modelling (SFC)
 
 
