@@ -61,7 +61,9 @@
 ### Algorithmic Economics
 * A course in game theory (Book by Martin J. Osborne and Ariel Rubinstein) 
 * An introduction to the theory of mechanism design (Book by Tilman Borger)
-* Algorithmic Game Theory (Book by Noam Nisan, Tim Roughgarden, Eva Tard¨os, and Vijay Vazirani)
+* Algorithmic Game Theory (Book by Noam Nisan, Tim Roughgarden, Eva Tardos, and Vijay Vazirani)
+
+### Complexity Economics
 
 ### Agent Based Modelling
 
