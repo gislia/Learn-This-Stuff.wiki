@@ -63,8 +63,7 @@
 * An introduction to the theory of mechanism design (Book by Tilman Borger)
 * Algorithmic Game Theory (Book by Noam Nisan, Tim Roughgarden, Eva Tardos, and Vijay Vazirani)
 * Economics and Computation: An Introduction to Algorithmic Game Theory, Computational Social Choice, and Fair Division (Book by Jörg Rothe)
-
-### Complexity Economics
+* Nonlinearity, Complexity and Randomness in Economics: Towards Algorithmic Foundations for Economics
 
 ### Agent Based Modelling
 
