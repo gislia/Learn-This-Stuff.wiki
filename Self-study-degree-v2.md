@@ -1,4 +1,5 @@
 # Algoritmic Economics
+
 ### Programming
 * edX - Dartmouth - Professional Certificate in C Programming with Linux
 * Udacity - C++ Nanodegree Certification for Programmers
