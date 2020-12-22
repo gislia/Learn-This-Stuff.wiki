@@ -26,14 +26,11 @@
 * Artificial Intelligence: A Modern Approach (Book)
 
 ### Machine learning
-* edX - Rice - MicroBachelors® Program in - Elements of Data Science
 * Introduction to Statistical Learning (Book and Youtube)
 * Coursera - Stanford - Machine Learning (Andrew Ng)
 * Coursera - Higher School of Economics - Advanced Machine Learning Specialization
-* edX - NYU - Professional Certificate in - Machine Learning and Finance
 * Feature Engineering and Selection: A Practical Approach for Predictive Models
 * Superintelligence: Paths, Dangers, Strategies (Book by Nick Bostrom)
-* Tidymodels
 
 ### Deep Learning
 * Coursera - deeplearning.ai - Deep Learning Specialization (Andrew Ng)
@@ -57,9 +54,8 @@
 * Youtube - Ben Lambert 
 
 ### Economics
+* Algorithmic Game Theory
 * Agent Based Modelling
 * Stock Flow Consistent Modelling (SFC)
 * Agent Based SFC
 
-### Credit Risk
-* edX - New York Institute of Finance - Professional Certificate in - Credit Risk and Credit Analysis
