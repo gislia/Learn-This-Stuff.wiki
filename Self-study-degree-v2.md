@@ -46,6 +46,7 @@
 
 ### HPC
 * Udacity -  Georgia Tech - High Performance Computing
+* Introduction to High Performance Scientific Computing (Book by David L. Chopp)
 
 ### Bayesian Statistics
 * Rethinking Statistics (Book and youtube)
