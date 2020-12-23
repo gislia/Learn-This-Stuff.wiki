@@ -58,15 +58,3 @@
 * SOAS - Econometric Analysis and Applications
 * SOAS - Financial Econometrics
 
-### Algorithmic Economics
-* A course in game theory (Book by Martin J. Osborne and Ariel Rubinstein) 
-* An introduction to the theory of mechanism design (Book by Tilman Borger)
-* Algorithmic Game Theory (Book by Noam Nisan, Tim Roughgarden, Eva Tardos, and Vijay Vazirani)
-* Economics and Computation: An Introduction to Algorithmic Game Theory, Computational Social Choice, and Fair Division (Book by Jörg Rothe)
-* Nonlinearity, Complexity and Randomness in Economics: Towards Algorithmic Foundations for Economics (Book by Stefano Zambelli, Donald A. R. George)
-
-### Agent Based Modelling
-
-### Stock Flow Consistent Modelling (SFC)
-
-
