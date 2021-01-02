@@ -3,6 +3,7 @@
 ### Programming
 * edX - Dartmouth - Professional Certificate in C Programming with Linux
 * Udacity - C++ Nanodegree Certification for Programmers
+* edX - MicroBachelors® Program in Programming & Data Structures
 * Structure and Interpretation of Computer Programs (Book and MIT course)
 * Clean Code (Book by Uncle Bob)
 * Introduction to Computational Thinking - computationalthinking.mit.edu
