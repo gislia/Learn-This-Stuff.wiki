@@ -59,3 +59,5 @@
 * SOAS - Econometric Analysis and Applications
 * SOAS - Financial Econometrics
 
+### Computational Social Science
+* Coursera - UCDavis - Computational Social Science Specialization
