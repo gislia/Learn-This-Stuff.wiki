@@ -10,3 +10,4 @@
 * Data Analysis Using Regression and Multilevel/Hierarchical Models (Andrew Gelman)
 * Bayesian Modeling and Computation in Python (Osvaldo A. Martin)
 * Probability Theory: The Logic of Science (E.T. Jaynes)
+* Causality: Models, Reasoning and Inference (Judea Pearl
