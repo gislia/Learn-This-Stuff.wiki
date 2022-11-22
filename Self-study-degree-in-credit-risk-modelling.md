@@ -11,3 +11,4 @@
 * Bayesian Modeling and Computation in Python (Osvaldo A. Martin)
 * Probability Theory: The Logic of Science (E.T. Jaynes)
 * Causality: Models, Reasoning and Inference (Judea Pearl
+* Bayesian Networks (Marco Scutari
