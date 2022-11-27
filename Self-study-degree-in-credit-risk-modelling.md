@@ -14,4 +14,5 @@
 * Bayesian Networks (Marco Scutari)
 
 ## Julia Programming
+* Julia - Bit by Bit (Noel Kalicharan)
 * Hands-on Design Patterns and Best Practices with Julia (Tom Kwong)
