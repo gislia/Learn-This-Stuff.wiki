@@ -12,3 +12,6 @@
 * Probability Theory: The Logic of Science (E.T. Jaynes)
 * Causality: Models, Reasoning and Inference (Judea Pearl
 * Bayesian Networks (Marco Scutari)
+
+## Julia Programming
+* Hands-on Design Patterns and Best Practices with Julia (Tom Kwong)
