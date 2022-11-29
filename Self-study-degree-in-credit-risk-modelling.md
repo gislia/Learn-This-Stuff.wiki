@@ -8,10 +8,11 @@
 * Bayesian Data Analysis (Andrew Gelman)
 * Regression and Other Stories  (Andrew Gelman)
 * Data Analysis Using Regression and Multilevel/Hierarchical Models (Andrew Gelman)
-* Bayesian Modeling and Computation in Python (Osvaldo A. Martin)
+* Bayesian Modelling and Computation in Python (Osvaldo A. Martin)
 * Probability Theory: The Logic of Science (E.T. Jaynes)
 * Causality: Models, Reasoning and Inference (Judea Pearl
 * Bayesian Networks (Marco Scutari)
+* Probabilistic Graphical Models: Principles and Techniques
 
 ## Julia Programming
 * Julia - Bit by Bit (Noel Kalicharan)
